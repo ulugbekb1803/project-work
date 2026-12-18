@@ -1,0 +1,9 @@
+{
+  "name": "ci-pipeline-test-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js project for practicing GitHub Actions CI",
+  "scripts": {
+    "test": "node --test"
+  }
+}
